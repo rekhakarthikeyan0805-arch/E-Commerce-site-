@@ -1,0 +1,6 @@
+{
+  "name": "ShopEase",
+  "description": "ShopEase is a full-stack e-commerce storefront with user authentication, product catalog management, shopping cart persistence, checkout, and order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
